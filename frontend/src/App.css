@@ -1,0 +1,277 @@
+/* App container */
+.app-container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Chat container */
+.chat-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+/* Chat header */
+.chat-header {
+  padding: 16px 24px;
+  border-bottom: 1px solid #e5e5e5;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Chat content */
+.chat-content {
+  flex: 1;
+  padding: 24px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Empty state */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.advisor-icon {
+  width: 80px;
+  height: 80px;
+  background-color: #f5f5f5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.advisor-icon-inner {
+  width: 30px;
+  height: 30px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8B5CF6;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.advisor-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.advisor-text {
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* Message Styles */
+.message {
+  display: flex;
+  margin-bottom: 16px;
+  width: 100%;
+  max-width: 800px;
+}
+
+/* Avatar Container */
+.message-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 12px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* User Avatar */
+.user-message .message-avatar {
+  background-color: #4d4d4d;
+}
+
+.user-initial {
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Bot Avatar */
+.bot-message .message-avatar {
+  background-color: transparent;
+  padding: 0;
+  border: 2px solid #8B5CF6;
+}
+
+.bot-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Message Content */
+.message-content {
+  padding: 12px 16px;
+  border-radius: 12px;
+  line-height: 1.5;
+}
+
+.user-message .message-content {
+  background-color: #f2f2f2;
+}
+
+.bot-message .message-content {
+  background-color: #f9f5ff;
+}
+
+/* Chat footer */
+.chat-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.message-form {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 24px;
+  padding: 4px 8px 4px 16px;
+}
+
+.message-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  padding: 8px 0;
+  outline: none;
+}
+
+.message-actions {
+  display: flex;
+  align-items: center;
+}
+
+.action-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #666666;
+  margin-left: 4px;
+}
+
+.send-button {
+  background-color: #8B5CF6;
+  color: white;
+}
+
+.send-button:disabled {
+  background-color: #d1d1d1;
+  cursor: not-allowed;
+}
+
+/* Recent chats */
+.recent-chats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.recent-chat-item {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.recent-chat-item:hover {
+  background-color: #1e1e1e;
+}
+
+.recent-chat-item.selected {
+  background-color: #2a2a2a;
+}
+
+/* Loading indicator */
+.loading-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 16px 0;
+}
+
+.loading-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #8B5CF6;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+
+.loading-dot:nth-child(2) {
+  animation-delay: 0.3s;
+}
+
+.loading-dot:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(0.8);
+    opacity: 0.5;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+/* New chat button for main content */
+.new-chat-button-main {
+  background-color: #8B5CF6;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.new-chat-button-main:hover {
+  background-color: #7c4dff;
+}
